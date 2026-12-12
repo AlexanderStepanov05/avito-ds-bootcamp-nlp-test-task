@@ -1,0 +1,143 @@
+{
+  "qa-buyer-price-kaggle": {
+    "epoch": "epoch-02",
+    "files": {
+      "best.json": {
+        "bytes": 26,
+        "sha256": "801077c010f4019b4aaefa1cedbcd997046f198cdc2fb3a5b0d0800aac38720d"
+      },
+      "epoch-02/config.json": {
+        "bytes": 900,
+        "sha256": "cbc8ecaf131cafd9fdfab2c5916b7c19c32dc7119c550b7fed7920ed82098117"
+      },
+      "epoch-02/model.safetensors": {
+        "bytes": 354552124,
+        "sha256": "9fec34755bbafcc0e1fd64c33ed45ed927c2c5fb384899dab70df5663b3f9ce5"
+      },
+      "epoch-02/tokenizer.json": {
+        "bytes": 3010086,
+        "sha256": "53b4c2826a7c212e34f4c1ba0c81b119039145dab0f57a4600df9ffea9bbc0b9"
+      },
+      "epoch-02/tokenizer_config.json": {
+        "bytes": 380,
+        "sha256": "4462f2399527c65c2eaaa75bf548f35fd0bf321f28c2d48e52b409767b6f4c86"
+      }
+    }
+  },
+  "qa-buyer-price-roberta-cold": {
+    "epoch": "epoch-02",
+    "files": {
+      "best.json": {
+        "bytes": 26,
+        "sha256": "801077c010f4019b4aaefa1cedbcd997046f198cdc2fb3a5b0d0800aac38720d"
+      },
+      "epoch-02/config.json": {
+        "bytes": 762,
+        "sha256": "2da9900cfdd27cf8cb3b50fe3eddc2d93dfb2d7a1085b5aa26c75aca82826a78"
+      },
+      "epoch-02/model.safetensors": {
+        "bytes": 708672132,
+        "sha256": "7d4514670c751a9c8627627a8bc3b3106273125b9b211d0108eb4af3c5d13c72"
+      },
+      "epoch-02/tokenizer.json": {
+        "bytes": 5384185,
+        "sha256": "fc772d6bde5b6d1867ddd610537734dfb389cad414f812b712085c5c1f536ea7"
+      },
+      "epoch-02/tokenizer_config.json": {
+        "bytes": 416,
+        "sha256": "1ae26e80acf5f55f42c143fbdfd72ecbd955e26398f16874a84c080b640a57cc"
+      },
+      "epoch-02/training.json": {
+        "bytes": 767,
+        "sha256": "c3fc97f6131502f561e78fdd5f99c5e3e16f3ce279442c567ff9dd6a4a2504f5"
+      }
+    }
+  },
+  "qa-buyer-price-contrast": {
+    "epoch": "epoch-01",
+    "files": {
+      "best.json": {
+        "bytes": 26,
+        "sha256": "8fb8612c0fc20f378302f4a0e37a2a29fe4c6d636cc63aa36029b9946f19ab13"
+      },
+      "epoch-01/config.json": {
+        "bytes": 900,
+        "sha256": "cbc8ecaf131cafd9fdfab2c5916b7c19c32dc7119c550b7fed7920ed82098117"
+      },
+      "epoch-01/model.safetensors": {
+        "bytes": 354552124,
+        "sha256": "737e43e21684263052d92991053a00a86cc93d0bacbdb1a629a2218aff0134d0"
+      },
+      "epoch-01/tokenizer.json": {
+        "bytes": 3010086,
+        "sha256": "53b4c2826a7c212e34f4c1ba0c81b119039145dab0f57a4600df9ffea9bbc0b9"
+      },
+      "epoch-01/tokenizer_config.json": {
+        "bytes": 379,
+        "sha256": "fa3e620718f539c8fad4970bc956b7fe8af53a0621fbd73fc3db9040fefe0825"
+      },
+      "epoch-01/training.json": {
+        "bytes": 877,
+        "sha256": "9fa50173eb607d5fbdd466e5a9d9b4e2eab4c2a18929422827ae172cd5351951"
+      }
+    }
+  },
+  "qa-buyer-price-roberta-services-realty": {
+    "epoch": "epoch-02",
+    "files": {
+      "best.json": {
+        "bytes": 26,
+        "sha256": "801077c010f4019b4aaefa1cedbcd997046f198cdc2fb3a5b0d0800aac38720d"
+      },
+      "epoch-02/config.json": {
+        "bytes": 762,
+        "sha256": "2da9900cfdd27cf8cb3b50fe3eddc2d93dfb2d7a1085b5aa26c75aca82826a78"
+      },
+      "epoch-02/model.safetensors": {
+        "bytes": 708672132,
+        "sha256": "53d4bae9f7a9e41b3db6b088780dd5c589f7ec29c7b4ce9b02285671d65840eb"
+      },
+      "epoch-02/tokenizer.json": {
+        "bytes": 5384185,
+        "sha256": "fc772d6bde5b6d1867ddd610537734dfb389cad414f812b712085c5c1f536ea7"
+      },
+      "epoch-02/tokenizer_config.json": {
+        "bytes": 415,
+        "sha256": "6809efb192fb9ae735f063160fab1d067f0387256b659f807a7979f1b3159710"
+      },
+      "epoch-02/training.json": {
+        "bytes": 651,
+        "sha256": "e5a5baeed1b701fd0faec2052b44e46c17414dc1fc7ec52fc1595e74c9daeed4"
+      }
+    }
+  },
+  "qa-buyer-price-rubert-services-realty": {
+    "epoch": "epoch-01",
+    "files": {
+      "best.json": {
+        "bytes": 26,
+        "sha256": "8fb8612c0fc20f378302f4a0e37a2a29fe4c6d636cc63aa36029b9946f19ab13"
+      },
+      "epoch-01/config.json": {
+        "bytes": 900,
+        "sha256": "cbc8ecaf131cafd9fdfab2c5916b7c19c32dc7119c550b7fed7920ed82098117"
+      },
+      "epoch-01/model.safetensors": {
+        "bytes": 354552124,
+        "sha256": "3053ae6caa88594e43fcf118d1dee69246513cca951debfb9a20cb6636ed5dba"
+      },
+      "epoch-01/tokenizer.json": {
+        "bytes": 3010086,
+        "sha256": "53b4c2826a7c212e34f4c1ba0c81b119039145dab0f57a4600df9ffea9bbc0b9"
+      },
+      "epoch-01/tokenizer_config.json": {
+        "bytes": 379,
+        "sha256": "fa3e620718f539c8fad4970bc956b7fe8af53a0621fbd73fc3db9040fefe0825"
+      },
+      "epoch-01/training.json": {
+        "bytes": 655,
+        "sha256": "75268adf386b5d10d3fd10c3023141df7db47b59cc7b0236d8b9e7fe22466212"
+      }
+    }
+  }
+}

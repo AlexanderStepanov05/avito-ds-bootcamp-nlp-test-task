@@ -1,0 +1,17 @@
+{
+  "input_sha256": {
+    "train": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70",
+    "val": "19d424038a373db9539ddcbbd61371c309a034bc66d46dbd2610403ff60823e6",
+    "test": "65e360217585efa520e1ac7959b6d2a3fab107ea40c38950f76c11f5089b3d4c"
+  },
+  "answer_sha256": "1f8968ef9a2559412bf32515f6b68e92f5953cb346b982b9d9ed70b87777808c",
+  "local_macro_f1": 0.9210955411839333,
+  "gate": {
+    "Transport": 0.05
+  },
+  "qa_stream_order": [
+    "rubert",
+    "rubert-contrast",
+    "ruroberta-large"
+  ]
+}

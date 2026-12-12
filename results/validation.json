@@ -1,0 +1,49 @@
+{
+  "local_macro_f1": 0.9210955411839333,
+  "local_verticals": {
+    "Goods": [
+      0.9493670886075949,
+      300,
+      317,
+      315
+    ],
+    "Transport": [
+      0.961974649766511,
+      721,
+      755,
+      744
+    ],
+    "Realty": [
+      0.9363057324840764,
+      147,
+      157,
+      157
+    ],
+    "Services": [
+      0.8367346938775511,
+      41,
+      51,
+      47
+    ]
+  },
+  "local_validation_type": "Reused development validation with blinded review",
+  "test_rows": 3349,
+  "test_prices": 1225,
+  "test_edits_by_vertical": {
+    "Transport": 38,
+    "Realty": 8,
+    "Services": 1,
+    "Goods": 2
+  },
+  "test_blind_edits": {
+    "Goods_drop": 2,
+    "Realty_swap": 7,
+    "Realty_drop": 1,
+    "Transport_swap": 23,
+    "Transport_drop": 9
+  },
+  "test_services_confirmations": 1,
+  "test_tree_edits": 6,
+  "sha256": "1f8968ef9a2559412bf32515f6b68e92f5953cb346b982b9d9ed70b87777808c",
+  "incumbent_sha256": "d3eb9359297f385e91108d11b0b085801a15857c291b8ae2308d6ad3c6af55e7"
+}

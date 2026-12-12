@@ -1,0 +1,10 @@
+*.csv
+checkpoints/
+score_cache/
+*.safetensors
+*.zip
+*.tar
+*.log
+.venv/
+__pycache__/
+.DS_Store

@@ -1,0 +1,104 @@
+[
+  {
+    "epoch": 1,
+    "macro": 0.8529209239306785,
+    "verticals": {
+      "Goods": [
+        0.905511811023622,
+        345,
+        378,
+        384
+      ],
+      "Transport": [
+        0.8947804473902237,
+        540,
+        615,
+        592
+      ],
+      "Realty": [
+        0.8697247706422019,
+        237,
+        277,
+        268
+      ],
+      "Services": [
+        0.7416666666666667,
+        89,
+        128,
+        112
+      ]
+    },
+    "thresholds": {
+      "Goods": 1.5615234375,
+      "Transport": -0.818359375,
+      "Realty": 0.80078125,
+      "Services": -0.611328125
+    },
+    "seconds": 69.88633851300006,
+    "initial": "/kaggle/temp/avito-ruroberta-large/parent-qa/epoch-02",
+    "revision": null,
+    "learning_rate": 8e-06,
+    "freeze_layers": 7,
+    "easy_negative_keep": 0.25,
+    "seed": 42,
+    "split": 0,
+    "verticals_trained": [
+      "Goods",
+      "Transport",
+      "Realty",
+      "Services"
+    ],
+    "contrast_examples": 2800
+  },
+  {
+    "epoch": 2,
+    "macro": 0.8520898035878611,
+    "verticals": {
+      "Goods": [
+        0.90956749672346,
+        347,
+        379,
+        384
+      ],
+      "Transport": [
+        0.8935108153078203,
+        537,
+        610,
+        592
+      ],
+      "Realty": [
+        0.8679927667269439,
+        240,
+        285,
+        268
+      ],
+      "Services": [
+        0.7372881355932204,
+        87,
+        124,
+        112
+      ]
+    },
+    "thresholds": {
+      "Goods": 0.501953125,
+      "Transport": -0.99609375,
+      "Realty": -0.08251953125,
+      "Services": -1.318359375
+    },
+    "seconds": 143.935740959,
+    "initial": "/kaggle/temp/avito-ruroberta-large/parent-qa/epoch-02",
+    "revision": null,
+    "learning_rate": 8e-06,
+    "freeze_layers": 7,
+    "easy_negative_keep": 0.25,
+    "seed": 42,
+    "split": 0,
+    "verticals_trained": [
+      "Goods",
+      "Transport",
+      "Realty",
+      "Services"
+    ],
+    "contrast_examples": 2800
+  }
+]
